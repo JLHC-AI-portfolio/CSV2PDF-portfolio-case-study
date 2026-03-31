@@ -1,0 +1,19 @@
+{
+  "name": "jlhc-ai-dev/board-game-club-catalog-pdf-builder",
+  "description": "Representative public case study for generating a printable board game club catalog from CSV data.",
+  "type": "project",
+  "require": {
+    "php": "^8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "ClubCatalog\\": "src/"
+    }
+  },
+  "scripts": {
+    "build-catalog": "php bin/build_catalog.php fixtures/board_games_catalog.csv output/board-game-club-catalog.pdf"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}
