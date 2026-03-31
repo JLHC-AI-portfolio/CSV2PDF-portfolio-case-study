@@ -10,7 +10,7 @@ The workflow is intentionally narrow:
 4. Render a cover page plus fixed-height entry cards.
 5. Write a single PDF file to `output/board-game-club-catalog.pdf`.
 
-That narrow shape is a deliberate design decision. In print-oriented automation, reviewability often matters more than theoretical flexibility. A reviewer needs to see where ordering happens, where text overflow is constrained, and where optional metadata becomes visible in the output instead of disappearing silently.
+That narrow shape is a deliberate design decision. In print-oriented automation, predictability often matters more than theoretical flexibility. Future maintainers need to see where ordering happens, where text overflow is constrained, and where optional metadata becomes visible in the output instead of disappearing silently.
 
 ## Schema Assumptions
 
@@ -30,7 +30,7 @@ Optional fields:
 - `image_ref`
 - `shelf_zone`
 
-The generator fails fast if required headers are missing or if a required value is blank on a populated row. Optional fields are normalized to visible placeholders so a reviewer can tell whether the source data was absent or intentionally omitted.
+The generator fails fast if required headers are missing or if a required value is blank on a populated row. Optional fields are normalized to visible placeholders so the output makes missing source data obvious instead of silently collapsing the field away.
 
 ## Preprocessing
 
@@ -54,7 +54,7 @@ The PDF uses a cover page followed by three fixed-height cards per page. Each ca
 - A `Club note` block for the description.
 - An explicit `Image slot` line for optional asset references.
 
-Fixed-height cards are more useful here than fluid vertical layout because they stabilize re-renders. If one description grows, only that entry changes internally; later entries do not slide onto different pages unless the card count changes. That makes visual review and version comparison much easier.
+Fixed-height cards are more useful here than fluid vertical layout because they stabilize re-renders. If one description grows, only that entry changes internally; later entries do not slide onto different pages unless the card count changes. That makes visual inspection and version comparison much easier.
 
 ## Pagination Rules
 
@@ -75,18 +75,18 @@ The builder is strict about source integrity and conservative about optional fie
 - Blank required values on non-empty rows: hard failure with row number.
 - Missing optional fields: normalized to explicit placeholders in the PDF.
 
-This split matters because silent failure is expensive in batch-generated print artifacts. A missing required title should stop the run. A missing image reference should not.
+This split matters because silent failure is expensive in batch-generated print documents. A missing required title should stop the run. A missing image reference should not.
 
 ## Batch-Generation Tradeoffs
 
-The implementation uses a small native PDF writer rather than an external rendering dependency. That choice keeps the runnable path self-contained and inspectable in a case-study repo, but it also narrows the supported layout surface:
+The implementation uses a small native PDF writer rather than an external rendering dependency. That choice keeps the runnable path self-contained and inspectable in a compact public example, but it also narrows the supported layout surface:
 
 - Good fit: simple text-first catalogs, deterministic card grids, stable print proofs.
 - Not yet covered: embedded images, custom font metrics, bleed-sensitive print production, or template systems managed by non-developers.
 
-In a production engagement, those missing features would probably justify a dedicated rendering library or a design-to-template workflow. In this public slice, the native writer is a better fit because it exposes the non-obvious pagination and overflow logic directly in the tracked code.
+If the workflow later needs those missing features, they would probably justify a dedicated rendering library or a design-to-template workflow. In this repository, the native writer is a better fit because it exposes the non-obvious pagination and overflow logic directly in the source code.
 
-## Python Review Surface
+## Optional Python Preflight
 
 The optional `tools/check_fixture_schema.py` script is intentionally small. Its role is not to compete with the PHP path, but to show where a cross-language automation stack often grows around the main renderer:
 

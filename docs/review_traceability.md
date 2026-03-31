@@ -1,4 +1,4 @@
-# Review Traceability
+# Input And Output Mapping
 
 ## Source Field To Rendered Surface Mapping
 
@@ -13,9 +13,9 @@
 | `image_ref` | `Image slot` footer line | Remains visible as a placement/reference note. |
 | `shelf_zone` | Metadata row | Demonstrates an extra operational field beyond the minimum seed columns. |
 
-## Review Artifacts
+## Key Files
 
-- Primary artifact: `output/board-game-club-catalog.pdf`
+- Sample PDF: `output/board-game-club-catalog.pdf`
 - Source fixture: `fixtures/board_games_catalog.csv`
 - Implementation notes: `docs/methodology.md`
 - Validation notes: `docs/validation.md`
@@ -27,11 +27,11 @@ The checked-in fixture includes `image_ref` values, but the repo does not ship b
 
 ## Extension Boundary
 
-Reasonable next steps after this review surface would include:
+Reasonable next steps for a fuller implementation would include:
 
 - resolving `image_ref` values against a real asset manifest,
 - swapping the native PDF writer for a richer renderer if typography or image placement becomes a requirement,
 - adding a CSV diff/preflight step in CI before the catalog build is triggered,
 - introducing print-template variants for different event formats.
 
-Those extensions are deliberately left out of the tracked implementation so the repo stays focused on the fixture-to-PDF workflow rather than drifting into a production bundle.
+Those extensions are deliberately left out of the current implementation so the repo stays focused on the fixture-to-PDF workflow rather than drifting into a larger production bundle.
