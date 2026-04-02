@@ -1,85 +1,94 @@
-# Board Game Club Catalog PDF Builder
+# Community Workshop Packet Builder
 
-This repository is a public case study for a board game club that keeps its lending catalog in CSV form and needs a dependable way to turn that data into a printable PDF booklet. The example stays intentionally small: one checked-in fixture, one command-line build path, and one stable output file that can be regenerated whenever the catalog changes.
+This repository packages a low-stakes but realistic automation slice: a PHP command-line tool that reads a checked-in CSV of fictional neighborhood workshops and rebuilds a print-ready facilitator packet as a merged PDF. The focus is deterministic batch processing rather than manual document editing, so the repo keeps one obvious input fixture, one obvious build command, and one obvious output artifact for review.
 
 ## Problem Statement
 
-Community clubs often manage inventory in spreadsheets because volunteers can edit them quickly between events. That format works for data entry, but it is awkward on a busy setup day when a host needs a print-friendly catalog. The useful automation target is a repeatable conversion from a simple CSV export into a readable multi-page PDF with stable ordering, consistent layout, and clear behavior when optional fields are missing.
+Community workshop programs often plan sessions in spreadsheets because coordinators can update dates, rooms, and facilitator notes quickly between events. That spreadsheet is useful for scheduling, but it is not a dependable handoff format for the person opening the room, staging materials, and running the session. The automation target here is a repeatable conversion from structured CSV rows into a facilitator packet that preserves order, exposes missing data early, and keeps each session page stable across reruns.
 
-## Why This Implementation Fits The Problem
+## Technical Mapping
 
-This workflow is script-driven and PHP-first because the job is mostly file handling, normalization, and deterministic page layout. The generator uses a fixed card grid instead of free-flowing composition so reruns stay easy to compare and the output location never changes. A small optional Python preflight script sits beside the PHP builder to show how teams often add lightweight input checks around a core renderer without turning a simple document pipeline into a large application.
+The implementation keeps the workflow shape narrow and inspectable:
+
+- CSV fixture in `fixtures/workshop_sessions.csv`
+- validation and normalization in PHP, with an optional Python preflight validator
+- deterministic session ordering before layout
+- templated PDF page generation with a native writer
+- one merged output artifact at `outputs/sample_workshop_packet.pdf`
+
+That choice is deliberate. This class of workflow usually fails in small operational ways such as malformed dates, truncated notes, or inconsistent packet order. A script-first PHP implementation makes those decisions explicit in source, while the lightweight Python validator shows where teams often add a fast schema gate around the main renderer.
 
 ## Data Strategy
 
-The repository includes a publishable fixture at `fixtures/board_games_catalog.csv`. It uses illustrative board game entries rather than commercial catalog data. Required fields cover the information needed to render each card (`title`, `category`, `player_count`, `age_guidance`, `play_time`, `short_description`), while `image_ref` and `shelf_zone` remain optional so the generator can demonstrate placeholder handling without requiring a full asset pipeline.
+The checked-in fixture uses fictional workshops, facilitators, rooms, and neighborhoods. It includes ordinary rows plus realistic variations:
+
+- longer setup and facilitation notes that exercise fixed-height text panels
+- one row without `accessibility_notes` so placeholder behavior stays visible
+- multiple neighborhoods and facilitators so the packet cover can summarize the schedule mix
+
+No private scheduling exports, participant data, or organization-specific branding are used in the repository.
 
 ## Scope Boundaries
 
-This example stops at the catalog-generation workflow. It does not include image embedding, CMS synchronization, approval steps, print-vendor packaging, localization, accessibility review for branded collateral, or typography tuning for a specific organization. Those decisions depend on the real operating environment and belong in a later production pass.
+This repo stops at the local scheduling-to-packet workflow. It does not cover registrations, live reminders, venue booking integrations, branded print design, remote asset storage, or vendor-facing print packaging. Those concerns depend on the operating environment and belong in a later productionization pass.
 
 ## Repository Layout
 
-- `bin/build_catalog.php`: primary CLI entry point.
-- `fixtures/board_games_catalog.csv`: checked-in sample input.
-- `output/board-game-club-catalog.pdf`: sample PDF for quick inspection.
-- `src/`: PHP implementation for fixture loading, normalization, layout, and PDF writing.
-- `tools/check_fixture_schema.py`: optional CSV preflight validator.
-- `docs/methodology.md`: implementation notes and tradeoffs.
-- `docs/review_traceability.md`: mapping between source fields, rendered surfaces, and future extension points.
-- `docs/validation.md`: executed checks and current runtime gaps.
+- `bin/build_packet.php`: primary CLI entry point
+- `fixtures/workshop_sessions.csv`: checked-in sample input
+- `outputs/sample_workshop_packet.pdf`: sample review artifact generated from the fixture
+- `outputs/validation_report.md`: concise validation evidence from the last local run
+- `src/`: PHP implementation for loading, validation, ordering, layout, and PDF writing
+- `tools/check_fixture_schema.py`: optional Python preflight validator
+- `docs/architecture.md`: module boundaries and workflow responsibilities
+- `docs/methodology.md`: validation logic, normalization rules, layout choices, and tradeoffs
+- `docs/review_traceability.md`: mapping between source fields, rendered packet sections, and future extension points
 
 ## Setup
 
-The standard setup path uses Composer, even though the current implementation avoids third-party runtime packages.
+Use the standard Composer setup path with PHP 8.1+:
 
 ```bash
 composer install
 ```
 
-If you only need a quick local run and already have PHP 8.1+ available, the entry point also works without Composer because the repo includes a tiny fallback autoloader.
+The runtime code is dependency-light, so the entry point also works directly with `php` if Composer is not available and the local machine can load `src/bootstrap.php`.
 
 ## Run
 
-Recommended command:
+Primary command:
 
 ```bash
-composer run build-catalog
+composer run build-packet
 ```
 
-Direct PHP command:
+Direct PHP equivalent:
 
 ```bash
-php bin/build_catalog.php fixtures/board_games_catalog.csv output/board-game-club-catalog.pdf
+php bin/build_packet.php fixtures/workshop_sessions.csv outputs/sample_workshop_packet.pdf
 ```
 
-Expected input path:
+Optional preflight:
 
-```text
-fixtures/board_games_catalog.csv
+```bash
+composer run validate-fixture
 ```
 
-Expected output path:
+## How To Review
 
-```text
-output/board-game-club-catalog.pdf
-```
+1. Inspect `fixtures/workshop_sessions.csv` to see the public input contract.
+2. Read `docs/methodology.md` for the ordering, validation, panel layout, and truncation rules.
+3. Open `outputs/sample_workshop_packet.pdf` to inspect the generated packet.
+4. Read `outputs/validation_report.md` for the bounded validation evidence.
+5. Re-run `composer run build-packet` to confirm the checked-in PDF can be regenerated from the fixture.
 
-## How To Inspect The Example
+## Validation And Failure Behavior
 
-1. Inspect `fixtures/board_games_catalog.csv` to see the input contract.
-2. Read `docs/methodology.md` for the normalization, layout, pagination, and overflow rules.
-3. Open `output/board-game-club-catalog.pdf` to inspect the sample result.
-4. Run `python3 tools/check_fixture_schema.py fixtures/board_games_catalog.csv` if you want a quick preflight summary before running the PHP builder.
-5. Rebuild the PDF with either `composer run build-catalog` or the direct `php` command above.
+- Missing required headers or required values stop the build with a row-specific error.
+- `session_date` must be `YYYY-MM-DD`.
+- `start_time` must be `HH:MM` in 24-hour time.
+- `duration_minutes` must be a positive integer.
+- `accessibility_notes` is optional and falls back to a visible on-page placeholder.
+- Longer text fields are wrapped into fixed-height panels and truncated with an ellipsis when they exceed the page budget.
 
-## Overflow And Missing-Field Behavior
-
-- Titles are wrapped to two lines in the card header.
-- Descriptions are wrapped to six lines and truncated with an ellipsis when the fixed-height card would overflow.
-- Missing `image_ref` values are rendered as `Image slot: pending`.
-- Missing `shelf_zone` values are normalized to `Club shelf to be assigned`.
-
-## Validation Snapshot
-
-Executed checks are listed in [docs/validation.md](docs/validation.md). The fixture validator, `composer.json` parsing, and PDF integrity checks were run locally. Rebuilding the sample PDF from PHP still requires a machine with `php` 8.1+ and `composer` available; that runtime gap is documented in the validation notes.
+No authenticated provider or secret-backed live path is needed for this workflow because the capability is fully demonstrated with checked-in inputs and local rendering.

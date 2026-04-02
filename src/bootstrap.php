@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 spl_autoload_register(static function (string $className): void {
-    $prefix = 'ClubCatalog\\';
+    $prefix = 'WorkshopPacket\\';
 
     if (!str_starts_with($className, $prefix)) {
         return;

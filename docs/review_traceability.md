@@ -4,34 +4,39 @@
 
 | CSV field | Used in output | Notes |
 | --- | --- | --- |
-| `title` | Card header | Wrapped to two lines to keep header height stable. |
-| `category` | Card header badge and sort order | Also drives the accent color selection. |
-| `player_count` | Metadata row | Rendered verbatim after whitespace normalization. |
-| `age_guidance` | Metadata row | Rendered verbatim after whitespace normalization. |
-| `play_time` | Metadata row | Rendered verbatim after whitespace normalization. |
-| `short_description` | `Club note` block | Wrapped to six lines, then truncated with an ellipsis. |
-| `image_ref` | `Image slot` footer line | Remains visible as a placement/reference note. |
-| `shelf_zone` | Metadata row | Demonstrates an extra operational field beyond the minimum seed columns. |
+| `session_code` | Session snapshot panel and page header | Validated as a lowercase slug so the packet can reference the session consistently. |
+| `title` | Session page title | Wrapped to two lines to keep the header height stable. |
+| `session_date` | Header metadata and session snapshot | Also drives primary packet sort order. |
+| `start_time` | Header metadata and session snapshot | Validated as `HH:MM` in 24-hour time. |
+| `duration_minutes` | Header metadata and session snapshot | Kept numeric so invalid values fail before rendering. |
+| `facilitator` | Session snapshot and subtitle line | Rendered verbatim after whitespace normalization. |
+| `neighborhood` | Session subtitle and accent color selection | Also participates in the deterministic sort order. |
+| `venue` | Session subtitle and session snapshot | Keeps room assignment visible in two places for quicker scanability. |
+| `materials` | `Materials Checklist` panel | Wrapped to a fixed line budget. |
+| `setup_notes` | `Setup Notes` panel | Wrapped to a fixed line budget and truncated if needed. |
+| `activity_outline` | `Facilitation Flow` panel | Wrapped to a larger fixed line budget and truncated if needed. |
+| `accessibility_notes` | `Accessibility And Contingency` panel | Optional. Falls back to a visible placeholder when blank. |
 
 ## Key Files
 
-- Sample PDF: `output/board-game-club-catalog.pdf`
-- Source fixture: `fixtures/board_games_catalog.csv`
+- Sample PDF: `outputs/sample_workshop_packet.pdf`
+- Source fixture: `fixtures/workshop_sessions.csv`
+- Architecture notes: `docs/architecture.md`
 - Implementation notes: `docs/methodology.md`
-- Validation notes: `docs/validation.md`
+- Validation notes: `outputs/validation_report.md`
 - Optional preflight helper: `tools/check_fixture_schema.py`
 
-## Placeholder Resource Strategy
+## Packet Layout Strategy
 
-The checked-in fixture includes `image_ref` values, but the repo does not ship binary image assets. That is intentional. For this class of workflow, there is usually an intermediate decision about whether image references point to local files, a DAM export, or a manually curated asset pack. The public case study keeps that dependency visible without pretending that a final asset pipeline already exists.
+The checked-in fixture stays purely text-first. That is intentional. For this class of facilitator workflow, the operational risk is usually around sequencing, room setup, and note visibility rather than rich media. The public case study keeps those decisions visible without pretending that branded templates, venue maps, or asset pipelines are already solved.
 
 ## Extension Boundary
 
 Reasonable next steps for a fuller implementation would include:
 
-- resolving `image_ref` values against a real asset manifest,
-- swapping the native PDF writer for a richer renderer if typography or image placement becomes a requirement,
-- adding a CSV diff/preflight step in CI before the catalog build is triggered,
-- introducing print-template variants for different event formats.
+- resolving venue maps, handout references, or signage assets against a real resource manifest,
+- swapping the native PDF writer for a richer renderer if typography or branded templates become a requirement,
+- adding a CSV diff/preflight step in CI before the packet build is triggered,
+- introducing packet variants for volunteer briefings, facilitator packets, or front-desk handoff sheets.
 
-Those extensions are deliberately left out of the current implementation so the repo stays focused on the fixture-to-PDF workflow rather than drifting into a larger production bundle.
+Those extensions are deliberately left out of the current implementation so the repo stays focused on the CSV-to-packet workflow rather than drifting into a larger production bundle.

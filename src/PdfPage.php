@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace ClubCatalog;
+namespace WorkshopPacket;
 
 final class PdfPage
 {

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace ClubCatalog;
+namespace WorkshopPacket;
 
 final class SimplePdfDocument
 {
@@ -24,7 +24,7 @@ final class SimplePdfDocument
         $this->pages[] = $page;
     }
 
-    public function save(string $outputPath, string $title = 'Board Game Club Catalog'): void
+    public function save(string $outputPath, string $title = 'Community Workshop Packet'): void
     {
         if ($this->pages === []) {
             throw new \RuntimeException('Cannot build a PDF with zero pages.');
@@ -85,12 +85,12 @@ final class SimplePdfDocument
         $objects[$infoObjectId] = sprintf(
             '<< /Title (%s) /Producer (%s) >>',
             $this->escapeText($title),
-            $this->escapeText('Pure PHP case-study catalog builder')
+            $this->escapeText('Pure PHP workshop packet builder')
         );
 
         ksort($objects);
 
-        $pdf = "%PDF-1.4\n%CaseStudyCatalog\n";
+        $pdf = "%PDF-1.4\n%WorkshopPacket\n";
         $offsets = [];
 
         foreach ($objects as $objectId => $objectBody) {
