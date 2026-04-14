@@ -1,0 +1,21 @@
+{
+  "name": "jlhc-ai-dev/community-workshop-packet-builder",
+  "description": "Script-first PHP utility for turning a checked-in workshop schedule CSV into a printable facilitator packet.",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "WorkshopPacket\\": "src/"
+    }
+  },
+  "scripts": {
+    "build-packet": "php bin/build_packet.php fixtures/workshop_sessions.csv outputs/sample_workshop_packet.pdf",
+    "validate-fixture": "python3 tools/check_fixture_schema.py fixtures/workshop_sessions.csv"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}

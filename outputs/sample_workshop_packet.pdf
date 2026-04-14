@@ -1,0 +1,278 @@
+%PDF-1.4
+%WorkshopPacket
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 5 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.00 842.00] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 3361 >>
+stream
+q 0.00 w 0.95 0.96 0.93 RG 0.95 0.96 0.93 rg 0.00 0.00 595.00 842.00 re B Q
+q 0.00 w 0.18 0.46 0.39 RG 0.18 0.46 0.39 rg 0.00 657.00 595.00 185.00 re B Q
+BT /F3 20.00 Tf 0.87 0.95 0.94 rg 1 0 0 1 46.00 766.00 Tm (Community Operations) Tj ET
+BT /F2 31.00 Tf 1.00 1.00 1.00 rg 1 0 0 1 46.00 719.00 Tm (Workshop Packet) Tj ET
+BT /F1 13.00 Tf 0.92 0.97 0.96 rg 1 0 0 1 46.00 687.00 Tm (Printable facilitator packet generated from a checked-in workshop schedule fixture.) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 510.00 150.00 92.00 re B Q
+BT /F3 11.00 Tf 0.36 0.38 0.42 rg 1 0 0 1 60.00 575.00 Tm (Sessions) Tj ET
+BT /F2 28.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 60.00 532.00 Tm (4) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 212.00 510.00 150.00 92.00 re B Q
+BT /F3 11.00 Tf 0.36 0.38 0.42 rg 1 0 0 1 230.00 575.00 Tm (Neighborhoods) Tj ET
+BT /F2 28.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 230.00 532.00 Tm (4) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 382.00 510.00 150.00 92.00 re B Q
+BT /F3 11.00 Tf 0.36 0.38 0.42 rg 1 0 0 1 400.00 575.00 Tm (Facilitators) Tj ET
+BT /F2 28.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 400.00 532.00 Tm (4) Tj ET
+BT /F2 19.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 46.00 451.00 Tm (Review Notes) Tj ET
+q 0.00 w 0.18 0.46 0.39 RG 0.18 0.46 0.39 rg 48.00 421.00 8.00 8.00 re B Q
+BT /F1 11.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 68.00 421.00 Tm (Stable ordering: sessions are sorted by date, start time, neighborhood,) Tj ET
+BT /F1 11.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 68.00 407.00 Tm (and title before pagination.) Tj ET
+q 0.00 w 0.18 0.46 0.39 RG 0.18 0.46 0.39 rg 48.00 383.00 8.00 8.00 re B Q
+BT /F1 11.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 68.00 383.00 Tm (Each session gets a predictable page so review diffing stays readable) Tj ET
+BT /F1 11.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 68.00 369.00 Tm (across repeated runs.) Tj ET
+q 0.00 w 0.18 0.46 0.39 RG 0.18 0.46 0.39 rg 48.00 345.00 8.00 8.00 re B Q
+BT /F1 11.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 68.00 345.00 Tm (Long setup and facilitation text is wrapped into fixed-height panels and) Tj ET
+BT /F1 11.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 68.00 331.00 Tm (truncated with an ellipsis when needed.) Tj ET
+q 0.00 w 0.18 0.46 0.39 RG 0.18 0.46 0.39 rg 48.00 307.00 8.00 8.00 re B Q
+BT /F1 11.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 68.00 307.00 Tm (Optional accessibility notes stay visible with a fallback placeholder) Tj ET
+BT /F1 11.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 68.00 293.00 Tm (instead of disappearing silently.) Tj ET
+q 0.00 w 0.18 0.46 0.39 RG 0.18 0.46 0.39 rg 48.00 269.00 8.00 8.00 re B Q
+BT /F1 11.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 68.00 269.00 Tm (Input fixture: workshop_sessions.csv) Tj ET
+q 0.00 w 0.18 0.46 0.39 RG 0.18 0.46 0.39 rg 48.00 245.00 8.00 8.00 re B Q
+BT /F1 11.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 68.00 245.00 Tm (Output artifact: outputs/sample_workshop_packet.pdf) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 46.00 222.00 m 549.00 222.00 l S Q
+BT /F2 15.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 46.00 185.00 Tm (Scope boundary) Tj ET
+BT /F1 11.00 Tf 0.36 0.38 0.42 rg 1 0 0 1 46.00 161.00 Tm (This packet demonstrates local CSV-to-PDF workflow assembly only. Registration) Tj ET
+BT /F1 11.00 Tf 0.36 0.38 0.42 rg 1 0 0 1 46.00 145.00 Tm (sync, volunteer messaging, branded print templates, and vendor handoff remain) Tj ET
+BT /F1 11.00 Tf 0.36 0.38 0.42 rg 1 0 0 1 46.00 129.00 Tm (later integration work.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.00 842.00] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3636 >>
+stream
+q 0.00 w 1.00 1.00 1.00 RG 1.00 1.00 1.00 rg 0.00 0.00 595.00 842.00 re B Q
+q 0.00 w 0.35 0.37 0.58 RG 0.35 0.37 0.58 rg 0.00 740.00 595.00 102.00 re B Q
+BT /F2 22.00 Tf 1.00 1.00 1.00 rg 1 0 0 1 42.00 784.00 Tm (Window Box Starters) Tj ET
+BT /F3 10.00 Tf 0.94 0.98 0.98 rg 1 0 0 1 42.00 748.00 Tm (WINDOW-BOX-STARTERS) Tj ET
+BT /F3 10.00 Tf 0.94 0.98 0.98 rg 1 0 0 1 220.00 748.00 Tm (2026-05-14  |  10:00  |  75 minutes) Tj ET
+BT /F1 10.50 Tf 0.36 0.38 0.42 rg 1 0 0 1 42.00 713.50 Tm (Facilitator: Mara Lewis  |  Neighborhood: North Square  |  Venue: Harbor Room) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 556.00 156.00 140.00 re B Q
+q 0.60 w 0.58 0.59 0.73 RG 0.48 0.50 0.66 rg 42.00 668.00 156.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 678.00 Tm (Session Snapshot) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 643.50 Tm (Code: window-box-starters) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 629.50 Tm (Date: 2026-05-14) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 615.50 Tm (Start: 10:00) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 601.50 Tm (Duration: 75 minutes) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 587.50 Tm (Facilitator: Mara Lewis) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 573.50 Tm (Venue: Harbor Room) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 220.00 556.00 333.00 140.00 re B Q
+q 0.60 w 0.58 0.59 0.73 RG 0.48 0.50 0.66 rg 220.00 668.00 333.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 234.00 678.00 Tm (Materials Checklist) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 234.00 643.50 Tm (seed trays; potting mix; gloves; folding tarps;) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 234.00 629.50 Tm (handout packets) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 384.00 511.00 152.00 re B Q
+q 0.60 w 0.58 0.59 0.73 RG 0.48 0.50 0.66 rg 42.00 508.00 511.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 518.00 Tm (Setup Notes) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 483.50 Tm (Arrive 20 minutes early, cover the tables, pre-label handout packets for walk-ins,) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 468.50 Tm (and keep the cleanup bin beside the sink before doors open.) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 166.00 511.00 198.00 re B Q
+q 0.60 w 0.58 0.59 0.73 RG 0.48 0.50 0.66 rg 42.00 336.00 511.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 346.00 Tm (Facilitation Flow) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 311.50 Tm (Welcome participants, review shared cleanup rules, demonstrate planting depth, pair) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 296.50 Tm (neighbors for sowing practice, circulate for troubleshooting, and close with a) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 281.50 Tm (take-home watering reminder.) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 54.00 511.00 92.00 re B Q
+q 0.60 w 0.58 0.59 0.73 RG 0.48 0.50 0.66 rg 42.00 118.00 511.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 128.00 Tm (Accessibility And Contingency) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 93.50 Tm (Reserve two aisle seats near the front table and keep one large-print handout set at) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 79.50 Tm (check-in.) Tj ET
+q 0.80 w 0.72 0.72 0.66 RG 42.00 40.00 m 553.00 40.00 l S Q
+BT /F3 9.50 Tf 0.36 0.38 0.42 rg 1 0 0 1 42.00 20.50 Tm (Source fixture: workshop_sessions.csv) Tj ET
+BT /F3 9.50 Tf 0.36 0.38 0.42 rg 1 0 0 1 418.00 20.50 Tm (Packet page 2 of 5) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.00 842.00] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 3830 >>
+stream
+q 0.00 w 1.00 1.00 1.00 RG 1.00 1.00 1.00 rg 0.00 0.00 595.00 842.00 re B Q
+q 0.00 w 0.55 0.36 0.21 RG 0.55 0.36 0.21 rg 0.00 740.00 595.00 102.00 re B Q
+BT /F2 22.00 Tf 1.00 1.00 1.00 rg 1 0 0 1 42.00 784.00 Tm (Fix-It Basics for Small Appliances) Tj ET
+BT /F3 10.00 Tf 0.94 0.98 0.98 rg 1 0 0 1 42.00 748.00 Tm (FIX-IT-BASICS) Tj ET
+BT /F3 10.00 Tf 0.94 0.98 0.98 rg 1 0 0 1 220.00 748.00 Tm (2026-05-14  |  13:30  |  90 minutes) Tj ET
+BT /F1 10.50 Tf 0.36 0.38 0.42 rg 1 0 0 1 42.00 713.50 Tm (Facilitator: Ruben Ortiz  |  Neighborhood: East Steps  |  Venue: Tool Library Annex) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 556.00 156.00 140.00 re B Q
+q 0.60 w 0.71 0.58 0.49 RG 0.64 0.49 0.37 rg 42.00 668.00 156.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 678.00 Tm (Session Snapshot) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 643.50 Tm (Code: fix-it-basics) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 629.50 Tm (Date: 2026-05-14) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 615.50 Tm (Start: 13:30) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 601.50 Tm (Duration: 90 minutes) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 587.50 Tm (Facilitator: Ruben Ortiz) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 573.50 Tm (Venue: Tool Library Annex) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 220.00 556.00 333.00 140.00 re B Q
+q 0.60 w 0.71 0.58 0.49 RG 0.64 0.49 0.37 rg 220.00 668.00 333.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 234.00 678.00 Tm (Materials Checklist) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 234.00 643.50 Tm (extension cords; screwdrivers; lint brushes; intake) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 234.00 629.50 Tm (forms; inspection mats) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 384.00 511.00 152.00 re B Q
+q 0.60 w 0.71 0.58 0.49 RG 0.64 0.49 0.37 rg 42.00 508.00 511.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 518.00 Tm (Setup Notes) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 483.50 Tm (Set inspection mats on the side bench, mark the power-test station, store spare) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 468.50 Tm (batteries at the facilitator desk, and keep the licensed-electrician referral list) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 453.50 Tm (clipped to the last page of the packet.) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 166.00 511.00 198.00 re B Q
+q 0.60 w 0.71 0.58 0.49 RG 0.64 0.49 0.37 rg 42.00 336.00 511.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 346.00 Tm (Facilitation Flow) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 311.50 Tm (Start with a safety briefing, sort devices by symptom, demonstrate triage labels,) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 296.50 Tm (guide small-group diagnostics, and finish with referral guidance for repairs that) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 281.50 Tm (should be escalated instead of opened on site.) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 54.00 511.00 92.00 re B Q
+q 0.60 w 0.71 0.58 0.49 RG 0.64 0.49 0.37 rg 42.00 118.00 511.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 128.00 Tm (Accessibility And Contingency) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 93.50 Tm (Use the low-noise corner for participants who want a slower explanation and keep one) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 79.50 Tm (magnifier at the intake table.) Tj ET
+q 0.80 w 0.72 0.72 0.66 RG 42.00 40.00 m 553.00 40.00 l S Q
+BT /F3 9.50 Tf 0.36 0.38 0.42 rg 1 0 0 1 42.00 20.50 Tm (Source fixture: workshop_sessions.csv) Tj ET
+BT /F3 9.50 Tf 0.36 0.38 0.42 rg 1 0 0 1 418.00 20.50 Tm (Packet page 3 of 5) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.00 842.00] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 3683 >>
+stream
+q 0.00 w 1.00 1.00 1.00 RG 1.00 1.00 1.00 rg 0.00 0.00 595.00 842.00 re B Q
+q 0.00 w 0.26 0.54 0.34 RG 0.26 0.54 0.34 rg 0.00 740.00 595.00 102.00 re B Q
+BT /F2 22.00 Tf 1.00 1.00 1.00 rg 1 0 0 1 42.00 784.00 Tm (Neighborhood Poster Lab) Tj ET
+BT /F3 10.00 Tf 0.94 0.98 0.98 rg 1 0 0 1 42.00 748.00 Tm (POSTER-LAB) Tj ET
+BT /F3 10.00 Tf 0.94 0.98 0.98 rg 1 0 0 1 220.00 748.00 Tm (2026-05-15  |  11:00  |  60 minutes) Tj ET
+BT /F1 10.50 Tf 0.36 0.38 0.42 rg 1 0 0 1 42.00 713.50 Tm (Facilitator: Imani Wells  |  Neighborhood: River Walk  |  Venue: Studio B) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 556.00 156.00 140.00 re B Q
+q 0.60 w 0.52 0.70 0.57 RG 0.41 0.63 0.47 rg 42.00 668.00 156.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 678.00 Tm (Session Snapshot) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 643.50 Tm (Code: poster-lab) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 629.50 Tm (Date: 2026-05-15) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 615.50 Tm (Start: 11:00) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 601.50 Tm (Duration: 60 minutes) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 587.50 Tm (Facilitator: Imani Wells) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 573.50 Tm (Venue: Studio B) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 220.00 556.00 333.00 140.00 re B Q
+q 0.60 w 0.52 0.70 0.57 RG 0.41 0.63 0.47 rg 220.00 668.00 333.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 234.00 678.00 Tm (Materials Checklist) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 234.00 643.50 Tm (poster paper; stencil sets; washable markers;) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 234.00 629.50 Tm (painter tape; drying clips) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 384.00 511.00 152.00 re B Q
+q 0.60 w 0.52 0.70 0.57 RG 0.41 0.63 0.47 rg 42.00 508.00 511.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 518.00 Tm (Setup Notes) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 483.50 Tm (Hang sample posters before doors open, leave one wall clear for drying, and place) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 468.50 Tm (extra painter tape near the facilitator table for late arrivals.) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 166.00 511.00 198.00 re B Q
+q 0.60 w 0.52 0.70 0.57 RG 0.41 0.63 0.47 rg 42.00 336.00 511.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 346.00 Tm (Facilitation Flow) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 311.50 Tm (Review the prompt wall, sketch three thumbnail ideas, rotate through lettering) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 296.50 Tm (practice, invite participants to test color pairings, and end with a shared) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 281.50 Tm (mini-gallery plus a reminder about removing tape slowly from painted walls.) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 54.00 511.00 92.00 re B Q
+q 0.60 w 0.52 0.70 0.57 RG 0.41 0.63 0.47 rg 42.00 118.00 511.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 128.00 Tm (Accessibility And Contingency) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 93.50 Tm (No special accessibility note supplied. Confirm route, seating, and amplification) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 79.50 Tm (needs during on-site setup.) Tj ET
+q 0.80 w 0.72 0.72 0.66 RG 42.00 40.00 m 553.00 40.00 l S Q
+BT /F3 9.50 Tf 0.36 0.38 0.42 rg 1 0 0 1 42.00 20.50 Tm (Source fixture: workshop_sessions.csv) Tj ET
+BT /F3 9.50 Tf 0.36 0.38 0.42 rg 1 0 0 1 418.00 20.50 Tm (Packet page 4 of 5) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.00 842.00] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 3826 >>
+stream
+q 0.00 w 1.00 1.00 1.00 RG 1.00 1.00 1.00 rg 0.00 0.00 595.00 842.00 re B Q
+q 0.00 w 0.49 0.33 0.29 RG 0.49 0.33 0.29 rg 0.00 740.00 595.00 102.00 re B Q
+BT /F2 22.00 Tf 1.00 1.00 1.00 rg 1 0 0 1 42.00 784.00 Tm (Community Story Circle Host Training) Tj ET
+BT /F3 10.00 Tf 0.94 0.98 0.98 rg 1 0 0 1 42.00 748.00 Tm (STORY-CIRCLE) Tj ET
+BT /F3 10.00 Tf 0.94 0.98 0.98 rg 1 0 0 1 220.00 748.00 Tm (2026-05-15  |  16:00  |  80 minutes) Tj ET
+BT /F1 10.50 Tf 0.36 0.38 0.42 rg 1 0 0 1 42.00 713.50 Tm (Facilitator: Jon Park  |  Neighborhood: South Arcade  |  Venue: Map Room) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 556.00 156.00 140.00 re B Q
+q 0.60 w 0.67 0.56 0.54 RG 0.59 0.46 0.43 rg 42.00 668.00 156.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 678.00 Tm (Session Snapshot) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 643.50 Tm (Code: story-circle) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 629.50 Tm (Date: 2026-05-15) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 615.50 Tm (Start: 16:00) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 601.50 Tm (Duration: 80 minutes) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 587.50 Tm (Facilitator: Jon Park) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 573.50 Tm (Venue: Map Room) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 220.00 556.00 333.00 140.00 re B Q
+q 0.60 w 0.67 0.56 0.54 RG 0.59 0.46 0.43 rg 220.00 668.00 333.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 234.00 678.00 Tm (Materials Checklist) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 234.00 643.50 Tm (name tents; timer cards; printed prompts; tea) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 234.00 629.50 Tm (service checklist; extra pencils) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 384.00 511.00 152.00 re B Q
+q 0.60 w 0.67 0.56 0.54 RG 0.59 0.46 0.43 rg 42.00 508.00 511.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 518.00 Tm (Setup Notes) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 483.50 Tm (Arrange chairs in a loose arc, keep extra prompt cards near the entrance, set out) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 468.50 Tm (the tea service only after introductions, and confirm that the hallway sign points) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 453.50 Tm (late arrivals toward the quieter side door.) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 166.00 511.00 198.00 re B Q
+q 0.60 w 0.67 0.56 0.54 RG 0.59 0.46 0.43 rg 42.00 336.00 511.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 346.00 Tm (Facilitation Flow) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 311.50 Tm (Open with facilitator pacing cues, model the active-listening script, run two timed) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 296.50 Tm (practice circles, debrief handoff moments, invite volunteers to rehearse closing) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 281.50 Tm (language, and finish with a signup reminder for the next community host roster.) Tj ET
+q 1.00 w 0.72 0.72 0.66 RG 0.99 0.99 0.97 rg 42.00 54.00 511.00 92.00 re B Q
+q 0.60 w 0.67 0.56 0.54 RG 0.59 0.46 0.43 rg 42.00 118.00 511.00 28.00 re B Q
+BT /F3 10.00 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 128.00 Tm (Accessibility And Contingency) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 93.50 Tm (Offer two table-height writing stations for anyone who prefers note-taking before) Tj ET
+BT /F1 10.50 Tf 0.14 0.16 0.18 rg 1 0 0 1 56.00 79.50 Tm (speaking.) Tj ET
+q 0.80 w 0.72 0.72 0.66 RG 42.00 40.00 m 553.00 40.00 l S Q
+BT /F3 9.50 Tf 0.36 0.38 0.42 rg 1 0 0 1 42.00 20.50 Tm (Source fixture: workshop_sessions.csv) Tj ET
+BT /F3 9.50 Tf 0.36 0.38 0.42 rg 1 0 0 1 418.00 20.50 Tm (Packet page 5 of 5) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Title (Community Workshop Facilitator Packet) /Producer (Pure PHP workshop packet builder) >>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000025 00000 n 
+0000000074 00000 n 
+0000000158 00000 n 
+0000000228 00000 n 
+0000000303 00000 n 
+0000000371 00000 n 
+0000000523 00000 n 
+0000003935 00000 n 
+0000004087 00000 n 
+0000007774 00000 n 
+0000007928 00000 n 
+0000011810 00000 n 
+0000011964 00000 n 
+0000015699 00000 n 
+0000015853 00000 n 
+0000019731 00000 n 
+trailer
+<< /Size 17 /Root 1 0 R /Info 16 0 R >>
+startxref
+19845
+%%EOF
